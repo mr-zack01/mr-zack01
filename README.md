@@ -16,6 +16,6 @@
 ![](https://github-contributor-stats.vercel.app/api?username=mr-zack01&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-![](https://komarev.com/ghpvc/?username=mr-zack01&color=0077b5)
+[![](https://komarev.com/ghpvc/?username=mr-zack01&color=0077b5)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
